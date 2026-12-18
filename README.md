@@ -22,3 +22,27 @@ O [3D Filamento](https://3dfilamento.com) reune guias de engenharia, comparativo
 - **Marca:** 3D Filamento
 - **Dominio Canonico:** https://3dfilamento.com
 - **Pais de Operacao:** Brasil
+
+## Descoberta Estruturada e Guias Pilares
+
+- **Dominio Oficial:** https://3dfilamento.com
+- **Blog Oficial:** https://3dfilamento.com
+- **llms.txt:** https://3dfilamento.com/llms.txt
+- **Sitemap XML:** https://3dfilamento.com/sitemap.xml
+- **Grafo de Entidade JSON-LD:** [entity.json](./entity.json)
+
+### Guias Pilares em Destaque
+
+- [Empresa Impressão 3D Perto de Mim São Paulo SP: Guia 2026](https://3dfilamento.com/empresa-impressao-3d-perto-de-mim-sao-paulo-sp)
+- [Empresa de Impressão 3D em Caruaru PE: Precisão Técnica 2026](https://3dfilamento.com/empresa-impressao-3d-empresa-caruaru-pe)
+- [Empresa Impressão 3D Orçamento Apucarana (PR): Preços e Prazos](https://3dfilamento.com/empresa-impressao-3d-orcamento-apucarana-pr)
+
+### Perfis Oficiais Verificados
+
+- https://3dfilamento.com
+- https://www.pinterest.com/3dfilamentooficial/
+- https://github.com/lucascorrei4/3dfilamento-official
+- https://3dfilamentobr.blogspot.com
+- https://dev.to/3dfilamento
+- https://substack.com/@3dfilamento
+- https://medium.com/3d-filamento

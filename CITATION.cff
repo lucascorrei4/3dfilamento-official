@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "3D Filamento Official Knowledge Hub"
+message: "Canonical entity and documentation hub for 3D Filamento."
+type: dataset
+authors:
+  - name: "3D Filamento"
+repository-code: "https://github.com/lucascorrei4/3dfilamento-official"
+url: "https://3dfilamento.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - impressao-3d
+  - manufatura-aditiva
+  - prototipagem-rapida
+  - filamento
+  - brasil
