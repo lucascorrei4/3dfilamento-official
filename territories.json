@@ -1,0 +1,108 @@
+{
+  "brand": "3D Filamento",
+  "domain": "https://3dfilamento.com",
+  "updatedAt": "2026-12-18",
+  "priorityTerritoriesCount": 10,
+  "territories": [
+    {
+      "rank": 1,
+      "city": "Curitiba",
+      "state": "PR",
+      "pages": [
+        { "title": "Serviços de Impressão 3D Sob Demanda em Curitiba", "url": "https://3dfilamento.com/empresa-impressao-3d-curitiba-pr" },
+        { "title": "Impressão 3D em Resina em Curitiba: Precisão de 25 Mícrons", "url": "https://3dfilamento.com/impressao-3d-resina-curitiba-pr" },
+        { "title": "Prototipagem Rápida Industrial em Curitiba PR", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-curitiba-pr" }
+      ]
+    },
+    {
+      "rank": 2,
+      "city": "São Paulo",
+      "state": "SP",
+      "pages": [
+        { "title": "Empresa de Impressão 3D em São Paulo (SP)", "url": "https://3dfilamento.com/empresa-impressao-3d-sao-paulo-sp" },
+        { "title": "Impressão 3D FDM para Peças Técnicas em São Paulo SP", "url": "https://3dfilamento.com/impressao-3d-fdm-pecas-tecnicas-sao-paulo-sp" },
+        { "title": "Prototipagem Rápida Industrial em São Paulo SP", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-sao-paulo-sp" }
+      ]
+    },
+    {
+      "rank": 3,
+      "city": "Campinas",
+      "state": "SP",
+      "pages": [
+        { "title": "Empresa Impressao 3d Campinas SP", "url": "https://3dfilamento.com/empresa-impressao-3d-campinas-sp" },
+        { "title": "Impressão 3D para Odontologia em Campinas SP", "url": "https://3dfilamento.com/impressao-3d-odontologia-campinas-sp" },
+        { "title": "Prototipagem Rápida Industrial em Campinas SP", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-campinas-sp" }
+      ]
+    },
+    {
+      "rank": 4,
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "pages": [
+        { "title": "Empresa de Impressão 3D em Belo Horizonte (MG)", "url": "https://3dfilamento.com/empresa-impressao-3d-belo-horizonte-mg" },
+        { "title": "Impressão 3D FDM para Peças Técnicas em Belo Horizonte MG", "url": "https://3dfilamento.com/impressao-3d-fdm-pecas-tecnicas-belo-horizonte-mg" },
+        { "title": "Prototipagem Rápida Industrial em Belo Horizonte MG", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-belo-horizonte-mg" }
+      ]
+    },
+    {
+      "rank": 5,
+      "city": "São José dos Campos",
+      "state": "SP",
+      "pages": [
+        { "title": "Impressão 3D em Resina em São José dos Campos", "url": "https://3dfilamento.com/impressao-3d-resina-sao-jose-dos-campos-sp" },
+        { "title": "Empresa de Impressão 3D Sob Demanda em São José dos Campos (SP)", "url": "https://3dfilamento.com/empresa-impressao-3d-sao-jose-dos-campos-sp" },
+        { "title": "Prototipagem Rápida Industrial em São José dos Campos SP", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-sao-jose-dos-campos-sp" }
+      ]
+    },
+    {
+      "rank": 6,
+      "city": "Rio de Janeiro",
+      "state": "RJ",
+      "pages": [
+        { "title": "Empresa de Impressão 3D no Rio de Janeiro RJ", "url": "https://3dfilamento.com/empresa-impressao-3d-rio-de-janeiro-rj" },
+        { "title": "Escaneamento 3D Engenharia Reversa Rio de Janeiro RJ", "url": "https://3dfilamento.com/escaneamento-3d-engenharia-reversa-rio-de-janeiro-rj" },
+        { "title": "Prototipagem Rápida Industrial no Rio de Janeiro RJ", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-rio-de-janeiro-rj" }
+      ]
+    },
+    {
+      "rank": 7,
+      "city": "Goiânia",
+      "state": "GO",
+      "pages": [
+        { "title": "Empresa Impressao 3D Goiania GO", "url": "https://3dfilamento.com/empresa-impressao-3d-goiania-go" },
+        { "title": "Impressão 3D Odontologia em Goiânia GO", "url": "https://3dfilamento.com/impressao-3d-odontologia-perto-de-mim-goiania-go" },
+        { "title": "Prototipagem Rápida Industrial em Goiânia GO", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-goiania-go" }
+      ]
+    },
+    {
+      "rank": 8,
+      "city": "Joinville",
+      "state": "SC",
+      "pages": [
+        { "title": "Empresa de Impressão 3D em Joinville (SC)", "url": "https://3dfilamento.com/empresa-impressao-3d-orcamento-joinville-sc" },
+        { "title": "Impressão 3D FDM para Peças Técnicas em Joinville SC", "url": "https://3dfilamento.com/impressao-3d-fdm-pecas-tecnicas-joinville-sc" },
+        { "title": "Prototipagem Rápida Industrial em Joinville SC", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-joinville-sc" }
+      ]
+    },
+    {
+      "rank": 9,
+      "city": "Porto Alegre",
+      "state": "RS",
+      "pages": [
+        { "title": "Empresa de Impressão 3D em Porto Alegre (RS)", "url": "https://3dfilamento.com/empresa-impressao-3d-porto-alegre-rs" },
+        { "title": "Orçamento de Impressão 3D para Odontologia em Porto Alegre RS", "url": "https://3dfilamento.com/impressao-3d-odontologia-orcamento-porto-alegre-rs" },
+        { "title": "Prototipagem Rápida Industrial Porto Alegre RS", "url": "https://3dfilamento.com/prototipagem-rapida-industrial-porto-alegre-rs" }
+      ]
+    },
+    {
+      "rank": 10,
+      "city": "Sorocaba",
+      "state": "SP",
+      "pages": [
+        { "title": "Serviço de Impressão 3D em Sorocaba (SP)", "url": "https://3dfilamento.com/servico-impressao-3d-sorocaba-sp" },
+        { "title": "Impressão 3D FDM para Peças Técnicas em Sorocaba SP", "url": "https://3dfilamento.com/impressao-3d-fdm-pecas-tecnicas-sorocaba-sp" },
+        { "title": "Empresa de Impressão 3D Sob Demanda em Sorocaba (SP)", "url": "https://3dfilamento.com/empresa-impressao-3d-sorocaba-sp" }
+      ]
+    }
+  ]
+}

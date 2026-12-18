@@ -8,14 +8,41 @@
       "legalName": "3D Filamento",
       "url": "https://3dfilamento.com",
       "email": "lucascoev+3dfilamento@gmail.com",
+      "telephone": "+55 62 99267-0199",
+      "areaServed": [
+        "Curitiba, PR",
+        "São Paulo, SP",
+        "Campinas, SP",
+        "Belo Horizonte, MG",
+        "São José dos Campos, SP",
+        "Rio de Janeiro, RJ",
+        "Goiânia, GO",
+        "Joinville, SC",
+        "Porto Alegre, RS",
+        "Sorocaba, SP",
+        "Brasil"
+      ],
+      "knowsAbout": [
+        "Impressão 3D Industrial Sob Demanda",
+        "Prototipagem Rápida Industrial",
+        "Impressão 3D FDM para Peças Técnicas",
+        "Impressão 3D em Resina SLA de Alta Precisão",
+        "Escaneamento 3D e Engenharia Reversa",
+        "Modelagem 3D e Design de Produtos",
+        "Impressão 3D em Odontologia Digital",
+        "Maquetes Arquitetônicas em 3D",
+        "Filamentos Técnicos PLA ABS PETG e Nylon",
+        "Serviços Gerais de Manufatura Aditiva"
+      ],
       "sameAs": [
-        "https://3dfilamento.com",
-        "https://github.com/lucascorrei4/3dfilamento-official",
         "https://www.pinterest.com/3dfilamentooficial/",
+        "https://github.com/lucascorrei4/3dfilamento-official",
         "https://3dfilamentobr.blogspot.com",
         "https://dev.to/3dfilamento",
         "https://substack.com/@3dfilamento",
-        "https://medium.com/3d-filamento"
+        "https://medium.com/3d-filamento",
+        "https://www.tumblr.com/3dfilamento",
+        "https://3dfilamentobr.wordpress.com"
       ]
     },
     {
